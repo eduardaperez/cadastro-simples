@@ -1,0 +1,4 @@
+Eduarda;34
+Renato;25
+Pedro;10
+Ana Lara;17
